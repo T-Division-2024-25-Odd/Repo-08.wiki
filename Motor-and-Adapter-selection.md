@@ -20,23 +20,25 @@ Density of acrylic sheet is 1.18 gm/cm^3
 
 MASS =DENSITY*VOLUME
 
-MASS =1.18*2401.25=233g
+MASS =1.18*2401.25=2833g
 
-MASS =2.33kg
+MASS =2.833kg
 
 FORCE =Mass*acceleration due to gravity
 
-F =2.33 *9.81
+F =2.833 *9.81
 
 F =27.5 N
 
 T =F *r
 
-T=27.5 *0.003
+T=27.79 *0.003
 
-T=7.8 and required torque is 8
+T=1.1
+ and 
 with FOS
-T =1.2*1.5=
+T =1.1*1.5=1.65 N
+required torque is 2
 ADAPTER SELECTION:
 
 POWER VALUE=2 * 5 * 1.2=12V
