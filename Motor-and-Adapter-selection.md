@@ -12,7 +12,9 @@ DIMENSIONS OF THE PARTS>
 
 5.SERVO ATTACHMENT =4.5 *5 *4.5=100.2cm^3
 
-TOTAL VOLUME = 1+2+3+4+5=2401.25cm^3
+6.
+TOTAL VOLUME = 1+2+3+4+5= 2401.25cm^3
+
 
 Density of acrylic sheet is 1.18 gm/cm^3
 
@@ -30,10 +32,11 @@ F =27.5 N
 
 T =F *r
 
-T=27.5 *0.288
+T=27.5 *0.003
 
 T=7.8 and required torque is 8
-
+with FOS
+T =1.2*1.5=
 ADAPTER SELECTION:
 
 POWER VALUE=2 * 5 * 1.2=12V
