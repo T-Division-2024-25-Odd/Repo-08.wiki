@@ -45,5 +45,18 @@ POWER VALUE=2 * 5 * 1.2=12V
 
 BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS.
 
-P=V*I
-POWER=12 *2 = 24W
+Servo motor
+1.Volume of  claw = 0.225*0.025*0.003 = 0.00001687
+
+2 Total volume of claw = 0.00010122
+
+3. Volume of disk = 0.00052
+TOTAL VOLUME = 36.215CM^3
+
+Density of acrylic sheet is 1.18 gm/cm^3
+
+MASS =DENSITY *VOLUME
+MASS =1.18 * 36.21 =42.73g =0.042kg
+FORCE=0.412 N
+T=0.412*0.003
+TORQUE=8
