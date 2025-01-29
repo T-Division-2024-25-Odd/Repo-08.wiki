@@ -1,4 +1,4 @@
-# **Head Massager Bot**
+# **Head Massager (Shiro Abhyanga) Bot**
 
 ## **Overview**
 The Head Massager Bot (Shiro Abhyaga bot) is an innovative and compact robotic solution designed to provide a soothing and relaxing head massage. This project was undertaken as part of the Engineering Exploration course at KLE Technological University to integrate technical skills, teamwork, and user-centered design.
